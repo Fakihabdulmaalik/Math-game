@@ -1,0 +1,17 @@
+a = 12
+b = 13
+c = 14
+d = 15
+
+print("a + b =", a + b)
+print("b + b =", b + b)
+print("c + d =", c + d)
+print("c + d =", c + d)
+
+answer = a + b + c
+question = input("So what is a + b + c? Enter your answer: ")
+
+if int(question) == answer:
+    print("You are correct!")
+else:
+    print("You are incorrect! The answer is", answer)
