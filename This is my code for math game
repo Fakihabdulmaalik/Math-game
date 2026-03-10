@@ -2,16 +2,177 @@ a = 12
 b = 13
 c = 14
 d = 15
+e = 23
+f = 16
+g = 7
+h = 2
+i = 3
 
-print("a + b =", a + b)
-print("b + b =", b + b)
-print("c + d =", c + d)
-print("c + d =", c + d)
+# ===== LEVEL 1 =====
+print("a =", a)
+print("b =", b)
+print("c =", c)
+print("d =", d)
 
-answer = a + b + c
-question = input("So what is a + b + c? Enter your answer: ")
+answer = a + b + c + d
+question = input("So what is a + b + c + d? Enter your answer: ")
 
 if int(question) == answer:
     print("You are correct!")
 else:
     print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 2? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 2 =====
+else:
+    print("a =", a)
+    print("b =", b)
+    print("c =", c)
+    print("d =", d)
+
+    answer = a + c + c + a
+    question = input("So what is a + c + c + a? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 3? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 3 =====
+else:
+    print("a =", a)
+    print("b =", b)
+    print("c =", c)
+    print("d =", d)
+
+    answer = b + b + d
+    question = input("So what is b + b + d? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 4? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 4 =====
+else:
+    print("a =", a)
+    print("e =", e)
+    print("f =", f)
+    print("i =", i)
+
+    answer = a + f + a + i
+    question = input("So what is a + f + a + i? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 5? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 5 =====
+else:
+    print("e =", e)
+    print("f =", f)
+    print("g =", g)
+
+    answer = e + f + g
+    question = input("So what is e + f + g? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 6? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 6 =====
+else:
+    print("e =", e)
+    print("g =", g)
+    print("h =", h)
+    print("i =", i)
+
+    answer = e + g + h + i
+    question = input("So what is e + g + h + i? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 7? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 7 =====
+else:
+    print("f =", f)
+    print("g =", g)
+    print("h =", h)
+
+    answer = f + g + h
+    question = input("So what is f + g + h? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+next_round = input("Wanna do level 8? (y/n): ")
+if next_round == "n":
+    print("Thanks for playing!")
+    no = input("Type 'quit': ")
+    if no == "quit":
+        quit()
+
+# ===== LEVEL 8 =====
+else:
+    print("e =", e)
+    print("f =", f)
+    print("g =", g)
+    print("h =", h)
+    print("i =", i)
+
+    answer = e + f + g + h + i
+    question = input("So what is e + f + g + h + i? Enter your answer: ")
+
+    if int(question) == answer:
+        print("You are correct!")
+    else:
+        print("You are incorrect! The answer is", answer)
+
+    print("Thanks for playing!")
